@@ -6,7 +6,7 @@ name: PHPUnit
 on:
   workflow_dispatch:
   push:
-    branches: [main, develop]
+    branches: [ci/297-phpunit]
     paths:
       - 'lib/**'
       - 'tests/**'
